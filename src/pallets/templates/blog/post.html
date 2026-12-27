@@ -1,5 +1,7 @@
 {% extends "layout.html" %}
 
+{% block title %}{{ page.title }} – {% endblock %}
+
 {% block page %}
   <h1>{{ page.title }}</h1>
   Posted by {{ page.author_name }} on {{ page.published.strftime("%Y-%m-%d") }}
